@@ -19,7 +19,30 @@ const writeDbJson = (data) => {
   fs.writeFileSync(DB_JSON_PATH, JSON.stringify(data, null, 2), 'utf8');
 };
 
-app.use(cors({ origin: process.env.CLIENT_URL || '*' }));
+const envOrigins = (process.env.CLIENT_URL || '')
+  .split(',')
+  .map((url) => url.trim().replace(/\/+$/, ''))
+  .filter(Boolean);
+
+const allowedOrigins = Array.from(
+  new Set([...envOrigins, 'http://localhost:5173', 'http://127.0.0.1:5173'])
+);
+
+const corsOptions = {
+  origin: (origin, callback) => {
+    if (!origin) return callback(null, true);
+    const cleanOrigin = origin.replace(/\/+$/, '');
+    if (envOrigins.length === 0 || allowedOrigins.includes('*') || allowedOrigins.includes(cleanOrigin)) {
+      return callback(null, cleanOrigin);
+    }
+    return callback(new Error(`CORS blocked for origin: ${origin}`));
+  },
+  methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization'],
+};
+
+app.use(cors(corsOptions));
+app.options('*', cors(corsOptions));
 app.use(express.json({ limit: '10mb' }));
 app.use('/api/user', require('./routes/user/authRoutes'));
 app.use('/api/user', require('./routes/user/appointmentRoutes'));
