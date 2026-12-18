@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, .font-display {
+    font-family: 'Cinzel', Georgia, serif;
+  }
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 bg-gold text-maroon font-bold px-6 py-2.5 rounded-lg border-2 border-gold shadow-sm transition-all duration-300 hover:bg-maroon hover:text-gold hover:border-gold active:scale-95;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 bg-transparent text-maroon font-bold px-5 py-2.5 rounded-lg border-2 border-gold transition-all duration-300 hover:bg-gold hover:text-maroon active:scale-95;
+}
+
+.inp {
+  @apply w-full border border-stone-300 bg-white rounded-lg px-3.5 py-2.5 text-sm text-stone-800 outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/30;
+}
+
+.card {
+  @apply bg-white rounded-2xl shadow-md border border-amber-100 border-t-4 border-t-gold;
+}
+
+@keyframes spin360 {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinReverse360 {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
