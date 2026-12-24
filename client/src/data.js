@@ -49,7 +49,7 @@ export const ACHARYA_REKHAA = {
   ],
   rating: '4.9',
   consultations: '8,500+',
-  phone: '+91 98765 43210',
+  phone: '+91 84199 63685',
   email: 'info@acharyaarekha.com',
   image: '/images/acharya-rekhaa.jpg',
   bio: 'With deep mastery in Parashari Jyotish, Scientific Vastu, Palmistry, Numerology, Reiki Energy Healing, and Relationship Counseling, Acharya Rekhaa empowers individuals and families to awaken clarity, align their destiny, and transform life with peace.',
@@ -369,8 +369,8 @@ export const VIDEOS = [
 ];
 
 export const CONTACT = {
-  phone: '+91 98765 43210',
-  whatsapp: '919876543210',
+  phone: '+91 84199 63685',
+  whatsapp: '918419963685',
   email: 'info@acharyaarekha.com',
   address: '24, Shastri Marg, Near Hanuman Mandir, Hazratganj, Lucknow, Uttar Pradesh 226001',
 };
