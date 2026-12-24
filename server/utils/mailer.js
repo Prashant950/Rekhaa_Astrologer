@@ -96,7 +96,7 @@ function wrapLayout({ badge, heading, subheading, bodyHtml, footerNote }) {
                 ${esc(footerNote || '24, Shastri Marg, Near Hanuman Mandir, Hazratganj, Lucknow, UP 226001')}
               </p>
               <p style="margin:0;font-size:11px;color:#fcd34d;">
-                Helpline: +91 98765 43210 • info@acharyaarekha.com
+                Helpline: +91 84199 63685 • info@acharyaarekha.com
               </p>
             </td>
           </tr>
@@ -181,7 +181,7 @@ exports.sendContactEmails = async (contact) => {
         ])}
       </table>
       <div style="margin-top:22px;text-align:center;">
-        <a href="https://wa.me/919876543210" style="display:inline-block;background-color:#F6AB23;color:#4b030b;font-weight:700;font-size:13px;text-decoration:none;padding:11px 22px;border-radius:8px;border:1px solid #d4890b;">
+        <a href="https://wa.me/918419963685" style="display:inline-block;background-color:#F6AB23;color:#4b030b;font-weight:700;font-size:13px;text-decoration:none;padding:11px 22px;border-radius:8px;border:1px solid #d4890b;">
           Chat with Kendra Desk on WhatsApp
         </a>
       </div>
@@ -318,7 +318,7 @@ exports.sendAppointmentEmails = async ({ appointment, user, serviceDoc }) => {
         <b>Next Steps:</b> You can view, reschedule, or update your appointment anytime inside your <b>User Dashboard</b>.
       </div>
       <div style="margin-top:20px;text-align:center;">
-        <a href="https://wa.me/919876543210" style="display:inline-block;background-color:#F6AB23;color:#4b030b;font-weight:700;font-size:13px;text-decoration:none;padding:11px 22px;border-radius:8px;border:1px solid #d4890b;">
+        <a href="https://wa.me/918419963685" style="display:inline-block;background-color:#F6AB23;color:#4b030b;font-weight:700;font-size:13px;text-decoration:none;padding:11px 22px;border-radius:8px;border:1px solid #d4890b;">
           Need Help? Message on WhatsApp
         </a>
       </div>
