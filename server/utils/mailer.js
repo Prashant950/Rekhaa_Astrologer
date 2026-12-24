@@ -96,7 +96,7 @@ function wrapLayout({ badge, heading, subheading, bodyHtml, footerNote }) {
                 ${esc(footerNote || '24, Shastri Marg, Near Hanuman Mandir, Hazratganj, Lucknow, UP 226001')}
               </p>
               <p style="margin:0;font-size:11px;color:#fcd34d;">
-                Helpline: +91 98765 43210 • namaste@acharyarekhaa.in
+                Helpline: +91 98765 43210 • info@acharyaarekha.com
               </p>
             </td>
           </tr>
